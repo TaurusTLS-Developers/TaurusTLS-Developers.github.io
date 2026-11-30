@@ -55,6 +55,15 @@
   </header>
   <main id="main">
     <h1>TaurusTLS Developer's Blog</h1>
+    <article id="November_30_26_TaurusTLS_1_1_0_60_Released">
+      <h2>TaurusTLS 1.1.0.60 Released</h2>
+      <p class="post-meta">November 30, 2026 by Alexander Tregubov</p>
+      <p>TaurusTLS 1.1.0.60 restores Lazarus design-time package compilation. The runtime package now builds reusable units so FPC can expand inline methods during the design-time build without recompiling runtime units.</p>
+      <p>Adding a TaurusTLS component to a Lazarus form or data module now adds only the <code>TaurusTLSRT</code> project dependency. Fixes <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/372">#372</a>.</p>
+      <p>This release also unifies the runtime and design-time package project structure across all supported Delphi releases, including the <code>ForIndy</code> variants, while retaining compiler-specific settings. It also fixes the About menu caption and restores splash image compatibility with older Delphi versions.</p>
+      <p><strong>Upgrading an existing source installation in place?</strong> This release moves design-time units to <code>Source/Design</code>. Back up any local changes, then remove the entire previous TaurusTLS <code>Source</code> directory before unpacking the new release. This prevents obsolete copies of moved units from remaining on the compiler search path.</p>
+      <p><strong>Upgrading from TaurusTLS 1.0?</strong> Version 1.1 requires explicit OpenSSL initialization before using TLS, hashing, or authentication. See the <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/main/Migration_to_1_1.md">1.0-to-1.1 migration guide</a> for initialization, configuration, and deployment examples.</p>
+    </article>
     <article id="November_27_26_TaurusTLS_1_1_Released">
       <h2>TaurusTLS 1.1 Released</h2>
       <p class="post-meta">November 27, 2026 by Alexander Tregubov</p>
@@ -74,7 +83,7 @@
     <article id="November_18_26_TaurusTLS_1_1_Beta_5_Released">
       <h2>TaurusTLS 1.1.0.58 Beta 5 Released</h2>
       <p class="post-meta">November 18, 2026 by Alexander Tregubov</p>
-      <p>TaurusTLS 1.1 Beta 5 is <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/releases/tag/1.1.0.58">now available for testing</a>. This update improves OpenSSL configuration, relative library paths and the Lazarus design-time experience:</p>
+      <p><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/releases/tag/1.1.0.58">TaurusTLS 1.1 Beta 5 is now available for testing</a>. This update improves OpenSSL configuration, relative library paths and the Lazarus design-time experience:</p>
       <ul>
         <li><strong>Reliable relative paths:</strong> Relative library directories are resolved against the working directory before searching. The resolved path stays consistent throughout loading, even if another thread changes the working directory.</li>
         <li><strong>Required or optional configuration:</strong> The new <code>RequireConfigFile</code> property controls whether a configuration file is mandatory. Missing optional files are skipped. An explicitly configured filename never falls back to another configuration, and the loader reports an effective filename only when a file was successfully applied.</li>
@@ -416,7 +425,10 @@
       <h2>Recent Posts</h2>
       <ul>
         <li>
-           <a href="#November_27_26_TaurusTLS_1_1_Released">TaurusTLS 1.1 Released</a>
+          <a href="#November_30_26_TaurusTLS_1_1_0_60_Released">TaurusTLS 1.1.0.60 Released</a>
+        </li>
+        <li>
+          <a href="#November_27_26_TaurusTLS_1_1_Released">TaurusTLS 1.1 Released</a>
         </li>
         <li>
           <a href="#November_18_26_TaurusTLS_1_1_Beta_5_Released">TaurusTLS 1.1.0.58 Beta 5 Released</a>
@@ -446,7 +458,7 @@
           <a href="#October_19_Dropping_OpenSSL_1_1">We are dropping all support for OpenSSL 1.1x</a>
         </li>
         <li>
-          <a href="#October_9_OpenSSL_4_1_0beta2_Binaries">OpenSSL 4.1.0beta1 Binaries Are Released</a>
+          <a href="#October_9_OpenSSL_4_1_0beta2_Binaries">OpenSSL 4.1.0beta2 Binaries Are Released</a>
         </li>
         <li>
           <a href="#September_29_OpenSSL_Released">OpenSSL 3.4.8, 3.5.9, 3.6.5, and 3.6.5 Released</a>
