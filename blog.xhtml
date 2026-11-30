@@ -58,7 +58,7 @@
     <article id="November_30_26_TaurusTLS_1_1_0_60_Released">
       <h2>TaurusTLS 1.1.0.60 Released</h2>
       <p class="post-meta">November 30, 2026 by Alexander Tregubov</p>
-      <p>TaurusTLS 1.1.0.60 restores Lazarus design-time package compilation. The runtime package now builds reusable units so FPC can expand inline methods during the design-time build without recompiling runtime units.</p>
+      <p><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/releases/tag/1.1.0.60">TaurusTLS 1.1.0.60</a> restores Lazarus design-time package compilation. The runtime package now builds reusable units so FPC can expand inline methods during the design-time build without recompiling runtime units.</p>
       <p>Adding a TaurusTLS component to a Lazarus form or data module now adds only the <code>TaurusTLSRT</code> project dependency. Fixes <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/372">#372</a>.</p>
       <p>This release also unifies the runtime and design-time package project structure across all supported Delphi releases, including the <code>ForIndy</code> variants, while retaining compiler-specific settings. It also fixes the About menu caption and restores splash image compatibility with older Delphi versions.</p>
       <p><strong>Upgrading an existing source installation in place?</strong> This release moves design-time units to <code>Source/Design</code>. Back up any local changes, then remove the entire previous TaurusTLS <code>Source</code> directory before unpacking the new release. This prevents obsolete copies of moved units from remaining on the compiler search path.</p>
