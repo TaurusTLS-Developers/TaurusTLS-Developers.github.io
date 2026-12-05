@@ -230,9 +230,11 @@ li {
 }
 
 /* Footer social icons: ensure no bullets and horizontal */
-footer .social-media-links ul,
-footer .social-media-links li {
-  list-style: none !important;
+footer .social-media-links img,
+footer .social-media-links svg {
+  width: 24px;
+  height: 24px;
+  display: block;
 }
 
 /* Tables - modern */
@@ -341,8 +343,8 @@ footer .social-media-links a {
   justify-content: center;
   color: #f1f5f9;
   background-color: var(--nav-bg);
-  min-height: 44px;
-  min-width: 44px;
+  min-height: 48px;
+  min-width: 48px;
   opacity: 0.95;
   transition: opacity var(--transition), transform var(--transition), color var(--transition);
 }
@@ -351,16 +353,15 @@ footer .social-media-links a:hover {
   opacity: 1;
   color: #ffffff;
   transform: translateY(-1px);
-  min-height: 44px;
-  min-width: 44px;
+  min-height: 48px;
+  min-width: 48px;
 }
 
 footer .social-media-links img,
 footer .social-media-links svg {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   display: block;
-  vertical-align: middle;
 }
 
 footer .copyright {
