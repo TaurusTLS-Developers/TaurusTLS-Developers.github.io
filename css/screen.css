@@ -93,6 +93,11 @@ p {
   margin: 0 0 1.25em;
 }
 
+.post-meta {
+ font-size: smaller;
+}
+}
+
 a {
   color: var(--accent-dark);
   background-color: var(--bg);

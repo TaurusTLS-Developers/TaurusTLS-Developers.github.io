@@ -56,6 +56,9 @@ body {
   margin: 0;
   padding: 0;
 }
+.post-meta {
+    font-size: smaller;
+}
 
 main,
 article {
