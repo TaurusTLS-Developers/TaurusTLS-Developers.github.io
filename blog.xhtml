@@ -55,6 +55,16 @@
   </header>
   <main id="main">
     <h1>TaurusTLS Developer's Blog</h1>
+    <article id="December_19_26_OpenSSL_Header_Changes">
+      <h2>TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</h2>
+      <p class="post-meta">Published on December 19, 2026 by Alexander Tregubov</p>
+      <p>Following several reports from developers, we have reviewed and corrected <strong>56 OpenSSL declarations</strong> across the BIO, EVP, IDEA, and SSL header units to align them more closely with the original OpenSSL C headers.</p>
+      <p>These changes introduce explicit buffer pointer types, correct parameter declarations and callback signatures, and make adapting OpenSSL examples to Delphi and Free Pascal more straightforward.</p>
+      <p><strong>Breaking changes:</strong> Applications using low-level OpenSSL routines directly may require source code adjustments. Applications using the standard TaurusTLS Indy IOHandler interfaces are not expected to require changes.</p>
+      <p>We invite everyone to review <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/pull/414">Pull Request #414</a>, test the proposed changes with your applications, and share your feedback. A side-by-side comparison of the original and corrected declarations is available in the <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/fix/issue356/Doc/Breaking%20Changes/Issue365_ParameterCorrections.md">migration guide</a>.</p>
+      <p><strong>We plan to merge these changes by the end of the day on December 24, 2026 (Pacific Time).</strong> Please let us know if you encounter any compatibility issues or have suggestions before then.</p>
+      <p>Thank you for helping us improve TaurusTLS!</p>
+    </article>
     <article id="December_18_26_versionmanager">
       <h2>VersionManager: A Separate Project for TaurusTLS Maintenance</h2>
       <p class="post-meta">Published on December 18, 2026 by J. Peter Mugaas</p>
