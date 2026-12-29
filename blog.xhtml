@@ -55,6 +55,19 @@
   </header>
   <main id="main">
     <h1>TaurusTLS Developer's Blog</h1>
+    <article id="December_28_26_Build">
+      <h2>TaurusTLS Build Numbers</h2>
+      <p class="post-meta">Published on December 28, 2026 by J. Peter Mugaas</p>
+      <p>We are improving how build numbers are incremented.  Previously, the GUI version of the VersionManager program was used to increment the build number and the generated files were checked in manually.  From now on, the <a href="https://github.com/TaurusTLS-Developers/versionmanager">VersionManager program</a> automatically increments the build number whenever a commit or merge is made to the <a href="https://github.com/TaurusTLS-Developers/TaurusTLS">TaurusTLS repository</a>.</p>
+      <p>From now on, the following files are prohibited in pull-requests (PR's) because they are managed by VersionManager:</p>
+      <ul>
+         <li><code>.dpk</code>, <code>.dproj</code>, <code>.groupproj</code>, <code>.lpk</code>, and <code>.pas</code> files in the <code>Packages</code> directory hierarchy</li>
+         <li><code>Source/TaurusTLS_Vers.inc</code></li>
+         <li><code>TaurusTLS_Developers.TaurusTLS.dspec</code></li>
+         <li><code>version.txt</code></li>
+      </ul>
+      <p>If you need to modify those files, please use <a href="https://github.com/TaurusTLS-Developers/versionmanager/blob/main/README.md">VersionManager's documentation</a> and the <em><a href="https://github.com/TaurusTLS-Developers/versionmanager/blob/main/Doc/Configuration_Reference.md">VersionManager INI Configuration Reference</a></em> instead of directly editing them.</p>
+    </article>
     <article id="December_19_26_OpenSSL_Header_Changes">
       <h2>TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</h2>
       <p class="post-meta">Published on December 19, 2026 by Alexander Tregubov</p>
@@ -520,6 +533,9 @@
     <aside>
       <h2>Recent Posts</h2>
       <ul>
+        <li>
+          <a href="#December_28_26_Build">TaurusTLS Build Numbers</a>
+        </li>
         <li>
           <a href="#December_19_26_OpenSSL_Header_Changes">TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</a>
         </li>
