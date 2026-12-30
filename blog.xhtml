@@ -55,6 +55,21 @@
   </header>
   <main id="main">
     <h1>TaurusTLS Developer's Blog</h1>
+    <article id="December_29_26_Build">
+      <h2>TaurusTLS Versioning and Package Generation</h2>
+      <p class="post-meta">Published on December 29, 2026 by J. Peter Mugaas</p>
+      <p>We have replaced the old GUI workflow with the standalone <a href="https://github.com/TaurusTLS-Developers/versionmanager/releases">VersionManager CLI</a>, which deterministically generates all Delphi/Lazarus packages and version files from <code>version.ini</code>, <code>config/versionmanager.ini</code>, and <code>templates/</code>. On every pull request, the read-only <strong>Check Generated Files</strong> workflow verifies that managed files are up to date; when updates are needed, regenerate them via the manual <strong>Sync Generated Files</strong> workflow (on <code>dev</code>/feature branches) or locally with <code>Scripts/regenerate-packages.ps1</code>.</p>
+    </article>
+    <article id="December_29_26_Prohibited_Files">
+      <h2>Files Prohibited from Manual Edits in Pull Requests and Why</h2>
+      <p class="post-meta">Published on December 29, 2026 by J. Peter Mugaas</p>
+      <p>RAD Studio and Lazarus frequently rewrite project metadata and local paths on open or build, causing noisy diffs and merge conflicts. Manual or IDE edits to these VersionManager-managed files are therefore rejected by the <strong>Check Generated Files</strong> workflow:</p>
+      <ul>
+        <li><code>Packages/</code> (Delphi <code>.dpk</code>, <code>.dproj</code>, <code>.groupproj</code>, Lazarus <code>.lpk</code>, and Lazarus-generated <code>.pas</code> files)</li>
+        <li><code>Source/TaurusTLS_Vers.inc</code>, <code>TaurusTLS_Developers.TaurusTLS.dspec</code>, and <code>version.txt</code></li>
+      </ul>
+      <p>Discard accidental IDE edits with <code>git checkout -- Packages/</code>, and keep local settings in <a href="https://docwiki.embarcadero.com/RADStudio/en/Option_Sets">RAD Studio Option Sets (<code>*.optset</code>)</a> or <a href="https://wiki.freepascal.org/IDE_Window:_Compiler_Options#Additions_and_Overrides">Lazarus Additions and Overrides</a>. When adding/removing units or updating templates, regenerate via <strong>Sync Generated Files</strong> or <a href="https://github.com/TaurusTLS-Developers/versionmanager/releases">VersionManager</a> — see <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and the <em><a href="https://github.com/TaurusTLS-Developers/versionmanager/blob/main/Doc/Configuration_Reference.md">INI Configuration Reference</a></em> for details.</p>
+    </article>
     <article id="December_19_26_OpenSSL_Header_Changes">
       <h2>TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</h2>
       <p class="post-meta">Published on December 19, 2026 by Alexander Tregubov</p>
@@ -520,6 +535,12 @@
     <aside>
       <h2>Recent Posts</h2>
       <ul>
+        <li>
+          <a href="#December_29_26_Build">TaurusTLS Versioning and Package Generation</a>
+        </li>
+        <li>
+          <a href="#December_29_26_Prohibited_Files">Files Prohibited from Manual Edits in Pull Requests and Why</a>
+        </li>
         <li>
           <a href="#December_19_26_OpenSSL_Header_Changes">TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</a>
         </li>
