@@ -55,6 +55,19 @@
   </header>
   <main id="main">
     <h1>TaurusTLS Developer's Blog</h1>
+    <article id="December_31_26_Release">
+      <h2><em>TaurusTLS 1.1.0.62 - Happy New Year</em> Release</h2>
+      <p class="post-meta">Published on December 31, 2026 by J. Peter Mugaas</p>
+      <p><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/releases/tag/1.1.0.62">TaurusTLS 1.1.0.62 - Happy New Year</a> is now available for download. It includes the following bug fixes:</p>
+      <ul>
+          <li><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/322">322 - A certificate that fails verification is accepted unless OnVerifyError is assigned</a></li>
+          <li><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/356">356 - OpenSSL routines ported with untyped var or const parameters may violate usage</a></li>
+          <li><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/394">394 - DPM Package compilation error in v1.1.61</a></li>
+          <li><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/399">339 - Handle international and overlength passwords in Indy LM/NTLMv1 responses</a></li>
+          <li><a href="https://github.com/TaurusTLS-Developers/TaurusTLS/issues/418">418 - EVP_CIPHER_INFO has the wrong size, so PEM_get_EVP_CIPHER_INFO overwrites the caller's memory</a></li>
+     </ul>
+     <p>We urge developers to upgrade their version of TaurusTLS to this one since it fixes many other issues.</p>
+    </article>
     <article id="December_29_26_Build">
       <h2>TaurusTLS Versioning and Package Generation</h2>
       <p class="post-meta">Published on December 29, 2026 by J. Peter Mugaas</p>
@@ -68,7 +81,7 @@
         <li><code>Packages/</code> (Delphi <code>.dpk</code>, <code>.dproj</code>, <code>.groupproj</code>, Lazarus <code>.lpk</code>, and Lazarus-generated <code>.pas</code> files)</li>
         <li><code>Source/TaurusTLS_Vers.inc</code>, <code>TaurusTLS_Developers.TaurusTLS.dspec</code>, and <code>version.txt</code></li>
       </ul>
-      <p>Discard accidental IDE edits with <code>git checkout -- Packages/</code>, and keep local settings in <a href="https://docwiki.embarcadero.com/RADStudio/en/Option_Sets">RAD Studio Option Sets (<code>*.optset</code>)</a> or <a href="https://wiki.freepascal.org/IDE_Window:_Compiler_Options#Additions_and_Overrides">Lazarus Additions and Overrides</a>. When adding/removing units or updating templates, regenerate via <strong>Sync Generated Files</strong> or <a href="https://github.com/TaurusTLS-Developers/versionmanager/releases">VersionManager</a> — see <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and the <em><a href="https://github.com/TaurusTLS-Developers/versionmanager/blob/main/Doc/Configuration_Reference.md">INI Configuration Reference</a></em> for details.</p>
+      <p>Discard accidental IDE edits with <code>git checkout -- Packages/</code>, and keep local settings in <a href="https://docwiki.embarcadero.com/RADStudio/en/Option_Sets">RAD Studio Option Sets (<code>*.optset</code>)</a> or <a href="https://wiki.freepascal.org/IDE_Window:_Compiler_Options#Additions_and_Overrides">Lazarus Additions and Overrides</a>. When adding/removing units or updating templates, regenerate via <strong>Sync Generated Files</strong> or <a href="https://github.com/TaurusTLS-Developers/versionmanager/releases">VersionManager program</a> — see <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and the <em><a href="https://github.com/TaurusTLS-Developers/versionmanager/blob/main/Doc/Configuration_Reference.md">INI Configuration Reference</a></em> for details.</p>
     </article>
     <article id="December_19_26_OpenSSL_Header_Changes">
       <h2>TaurusTLS: OpenSSL Header Changes — Your Feedback Is Welcome!</h2>
@@ -76,7 +89,7 @@
       <p>Following several reports from developers, we have reviewed and corrected <strong>56 OpenSSL declarations</strong> across the BIO, EVP, IDEA, and SSL header units to align them more closely with the original OpenSSL C headers.</p>
       <p>These changes introduce explicit buffer pointer types, correct parameter declarations and callback signatures, and make adapting OpenSSL examples to Delphi and Free Pascal more straightforward.</p>
       <p><strong>Breaking changes:</strong> Applications using low-level OpenSSL routines directly may require source code adjustments. Applications using the standard TaurusTLS Indy IOHandler interfaces are not expected to require changes.</p>
-      <p>We invite everyone to review <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/pull/414">Pull Request #414</a>, test the proposed changes with your applications, and share your feedback. A side-by-side comparison of the original and corrected declarations is available in the <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/fix/issue356/Doc/Breaking%20Changes/Issue365_ParameterCorrections.md">migration guide</a>.</p>
+      <p>We invite everyone to review <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/pull/414">Pull Request #414</a>, test the proposed changes with your applications, and share your feedback. A side-by-side comparison of the original and corrected declarations is available in the <a href="https://github.com/TaurusTLS-Developers/TaurusTLS/blob/main/Migration_to_1_1.md">migration guide</a>.</p>
       <p><strong>We plan to merge these changes by the end of the day on December 24, 2026 (Pacific Time).</strong> Please let us know if you encounter any compatibility issues or have suggestions before then.</p>
       <p>Thank you for helping us improve TaurusTLS!</p>
     </article>
@@ -535,6 +548,9 @@
     <aside>
       <h2>Recent Posts</h2>
       <ul>
+        <li>
+          <a href="#December_31_26_Release"><em>TaurusTLS 1.1.0.62 - Happy New Year</em> Release</a>
+        </li>
         <li>
           <a href="#December_29_26_Build">TaurusTLS Versioning and Package Generation</a>
         </li>
